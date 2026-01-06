@@ -19,7 +19,7 @@ DEST="/usr/local/bin/ug67-openvpn"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-RAW_URL="${RAW_URL:-https://raw.githubusercontent.com/REPLACE_ME/REPLACE_ME/main/ug67_openvpn_tcp.sh}"
+RAW_URL="${RAW_URL:-https://raw.githubusercontent.com/sadrazkh/ug67-openvpn-tcp-setup/main/ug67_openvpn_tcp.sh}"
 
 echo "[*] Downloading: $RAW_URL"
 curl -fsSL "$RAW_URL" -o "$TMP/ug67_openvpn_tcp.sh"
