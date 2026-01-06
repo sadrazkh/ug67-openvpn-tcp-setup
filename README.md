@@ -23,13 +23,13 @@
 2) داخل `install.sh` مقدار `RAW_URL` را به ریپو خودتان تغییر دهید:
 
 ```bash
-RAW_URL="https://raw.githubusercontent.com/<YOUR_USER>/<YOUR_REPO>/main/ug67_openvpn_tcp.sh"
+RAW_URL="https://raw.githubusercontent.com/sadrazkh/ug67-openvpn-tcp-setup/main/ug67_openvpn_tcp.sh"
 ```
 
 3) سپس روی سرور اجرا کنید:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<YOUR_USER>/<YOUR_REPO>/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/sadrazkh/ug67-openvpn-tcp-setup/main/install.sh | sudo bash
 ```
 
 این دستور فایل زیر را نصب می‌کند:
